@@ -1,0 +1,200 @@
+
+/* Configuración general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: #172b70;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Títulos secundarios */
+h2 {
+    color: #172b70;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+/* Sección del formulario */
+.form-section {
+    border: 1px solid #c5cbd3;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 25px;
+}
+
+/* Formulario */
+.form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+/* Campos de entrada */
+.form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #9da5af;
+    border-radius: 7px;
+    font-size: 14px;
+    background-color: #fff;
+    outline: none;
+}
+
+/* Efecto al seleccionar un campo */
+.form input:focus {
+    border-color: #172bce;
+    box-shadow: 0 0 4px rgba(23, 43, 206, 0.3);
+}
+
+/* Botón principal */
+#btnGuardar {
+    grid-column: span 2;
+    background-color: #1717df;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Efecto del botón principal */
+#btnGuardar:hover {
+    background-color: #1010b5;
+}
+
+/* Botón cancelar */
+#btnCancelar {
+    grid-column: span 2;
+    background-color: #777;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* Contenedor de tarjetas */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Tarjeta individual */
+.pelicula {
+    width: 225px;
+    border: 1px solid #c5cbd3;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #fff;
+}
+
+/* Imagen de la película */
+.pelicula img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+/* Nombre de la película */
+.pelicula h3 {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 7px;
+}
+
+/* Información de la película */
+.pelicula p {
+    font-size: 12px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* Contenedor de botones */
+.card-buttons {
+    display: flex;
+    gap: 7px;
+    margin-top: 10px;
+}
+
+/* Botones de las tarjetas */
+.card-buttons button {
+    flex: 1;
+    padding: 8px 5px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1717df;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Efecto actualizar */
+.card-buttons button:hover {
+    background-color: #1010b5;
+}
+
+/* Botón eliminar */
+.card-buttons .delete {
+    background-color: #c90016;
+}
+
+/* Efecto eliminar */
+.card-buttons .delete:hover {
+    background-color: #990010;
+}
+
+/* Adaptación a dispositivos móviles */
+@media (max-width: 600px) {
+
+    .container {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .form {
+        grid-template-columns: 1fr;
+    }
+
+    #btnGuardar,
+    #btnCancelar {
+        grid-column: span 1;
+    }
+
+    .card-container {
+        justify-content: center;
+    }
+
+    .pelicula {
+        width: 100%;
+        max-width: 300px;
+    }
+}
